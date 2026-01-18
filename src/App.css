@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #F8FAFC;
+  color: #1E293B;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #0F172A;
+
+}
+
+.logo {
+  font-size: 22px;
+  color: #F8FAFC;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  color:#F8FAFC;
+}
+
+.nav-links li {
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.nav-links li:hover {
+  opacity: 1;
+}
+
+/* Pages */
+.page {
+  height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap:1px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin: 15px 0;
+}
+
+.profile {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+.page p {
+  max-width: 600px;
+  opacity: 0.85;
+}
+
+.list {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.list li {
+  margin: 8px 0;
+}
+
+footer {
+  margin-top: 25px;
+  font-size: 12px;
+  opacity: 0.6;
+}
